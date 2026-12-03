@@ -17,6 +17,10 @@ body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Ari
 .eyebrow{display:inline-block;margin-top:26px;background:linear-gradient(180deg,#FFE27A,#F59E0B);color:#5A2E00;font-weight:900;font-size:12px;letter-spacing:.12em;padding:7px 13px;border-radius:8px;box-shadow:0 4px 0 #B45309}
 h1{font-size:56px;line-height:1;margin:14px 0 14px;font-weight:900;letter-spacing:-.5px;text-shadow:0 6px 0 rgba(5,20,60,.5)}
 h1 span{color:var(--gold)}
+.stamp{position:absolute;right:44px;top:110px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFF3B0,#FFC93C 45%,#E0A100 100%);border:5px double #B5121B;box-shadow:0 12px 0 #8A5A00,0 22px 30px rgba(0,0,0,.3);transform:rotate(-12deg);display:flex;align-items:center;justify-content:center;text-align:center;color:#B5121B;font-weight:900;z-index:3}
+.stamp small{display:block;font-size:12px;letter-spacing:.08em}
+.stamp b{display:block;font-size:24px;line-height:1.05}
+.stamp em{display:block;font-style:normal;font-size:13px;background:#B5121B;color:#FFE27A;border-radius:6px;padding:3px 8px;margin-top:4px}
 .sapo{font-size:16px;line-height:1.55;max-width:720px;margin:0;opacity:.96}
 .sapo b{color:var(--gold)}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:0 44px;margin-top:-80px;position:relative}
@@ -80,6 +84,8 @@ h2 em{font-style:normal;color:var(--red)}
 .tc .h{font-weight:900;font-size:12px;letter-spacing:.1em;color:#fff;display:inline-block;padding:5px 9px;border-radius:7px;margin-bottom:8px}
 .tc.g .h{background:#B5121B}
 .tc.b .h{background:#1558C9}
+.tc.cert{grid-column:1 / span 2}
+.tc.cert .h{background:#0A2B6E}
 .tc p{margin:0;font-size:15px;color:#1F2D4A}
 .tc p b{color:var(--navy)}
 .guar{grid-column:1 / span 2;background:linear-gradient(160deg,#B5121B,#7A0A12);color:#fff;border-radius:16px;padding:18px 22px;box-shadow:0 10px 0 #4A0509;display:flex;align-items:center;gap:20px}
@@ -110,6 +116,7 @@ footer img{height:54px;width:54px;border-radius:12px}
   </div>
   <span class="eyebrow">THƯ MỜI HỢP TÁC · TIKTOK</span>
   <h1>TẾT ẤM<br><span>CÙNG 30SHINE SHOP</span></h1>
+  <div class="stamp"><div><small>HOA HỒNG</small><b>CAO NHẤT</b><small>THỊ TRƯỜNG</small><em>TẾT 2027</em></div></div>
   <p class="sapo">30Shine Shop là kênh chăm sóc da và tóc dành riêng cho nam giới, bán hàng <b>chính hãng</b> với hai nhãn Dr.FORSKIN và Glanzen. Tết đến, sản phẩm làm đẹp cho nam lên ngôi. 30Shine Shop đang tìm người đồng hành Tết 2027, sẵn sàng trả <b>mức hoa hồng cạnh tranh nhất thị trường</b>.</p>
 </header>
 
@@ -118,7 +125,6 @@ footer img{height:54px;width:54px;border-radius:12px}
   <div class="st b"><div class="n">15%</div><div class="t">Dr.FORSKIN</div><div class="d">Hoa hồng · chăm sóc da nam</div></div>
   <div class="st y"><div class="n">100%</div><div class="t">Hoàn chi phí hàng mẫu</div><div class="d">Khi bán từ 2 đơn</div></div>
 </div>
-<div class="banner">HOA HỒNG CAO NHẤT THỊ TRƯỜNG TẾT 2027</div>
 
 <section>
   <h2>3 bước, <em>hốt bạc</em></h2>
@@ -167,6 +173,7 @@ footer img{height:54px;width:54px;border-radius:12px}
   <p class="kicker">Những điều bạn nói thẳng được trong video.</p>
   <div class="tr">
     <div class="guar"><div class="big">HOÀN 120%</div><p><b>nếu phát hiện hàng giả, hàng nhái</b> mua từ 30Shine Shop. Khách mua yên tâm, bạn nói thẳng được.</p></div>
+    <div class="tc cert"><span class="h">CÔNG BỐ SẢN PHẨM</span><p><b>Phiếu công bố mỹ phẩm số 216289/23/CBMP-QLD</b>, cấp ngày 07/11/2023, cho sữa rửa mặt Dr.FORSKIN than hoạt tính.</p></div>
     <div class="tc g"><span class="h">GLANZEN</span><p><b>Đất sét Kaolin công thức từ Đức.</b> Ghi rõ trên bao bì Clay Wax, khách tự đối chiếu được.</p></div>
     <div class="tc b"><span class="h">DR.FORSKIN</span><p><b>2 dòng, 2 nhu cầu.</b> Than hoạt tính cho da dầu đen sạm. Tràm trà cho da dầu mụn, nhạy cảm.</p></div>
   </div>
