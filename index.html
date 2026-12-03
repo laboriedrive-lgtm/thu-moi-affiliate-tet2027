@@ -10,14 +10,16 @@
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:15px}
 .wrap{max-width:1000px;margin:0 auto;background:#fff;overflow:hidden}
-.hero{background:radial-gradient(circle at 85% 20%,rgba(255,201,60,.5),transparent 35%),radial-gradient(circle at 10% 90%,rgba(47,134,255,.6),transparent 40%),linear-gradient(160deg,#1E4A8C 0%,#2D6BC4 60%,#4F93E0 100%);color:#fff;padding:30px 44px 120px}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 20%,rgba(255,201,60,.5),transparent 35%),radial-gradient(circle at 10% 90%,rgba(47,134,255,.6),transparent 40%),linear-gradient(160deg,#1E4A8C 0%,#2D6BC4 60%,#4F93E0 100%);color:#fff;padding:30px 44px 120px}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,233,166,.18) 2px,transparent 2.5px);background-size:26px 26px;pointer-events:none}
+.hero>*{position:relative}
 .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px}
 .logo{height:104px;width:104px;border-radius:22px;border:3px solid #fff;box-shadow:0 10px 0 rgba(5,20,60,.45),0 18px 30px rgba(0,0,0,.25);object-fit:cover}
 .pill{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;font-weight:800;font-size:12px;letter-spacing:.1em}
 .eyebrow{display:inline-block;margin-top:26px;background:linear-gradient(180deg,#FFE9A6,#F2B94A);color:#5A2E00;font-weight:900;font-size:12px;letter-spacing:.12em;padding:7px 13px;border-radius:8px;box-shadow:0 4px 0 #C98A2B}
 h1{font-size:56px;line-height:1;margin:14px 0 14px;font-weight:900;letter-spacing:-.5px;text-shadow:0 6px 0 rgba(5,20,60,.5)}
 h1 span{color:var(--gold)}
-.stamp{position:absolute;right:44px;top:110px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFF3B0,#FFD76A 45%,#E8B34A 100%);border:5px double #B9474D;box-shadow:0 12px 0 #9A7030,0 22px 30px rgba(0,0,0,.3);transform:rotate(-12deg);display:flex;align-items:center;justify-content:center;text-align:center;color:#B9474D;font-weight:900;z-index:3}
+.stamp{position:absolute;right:44px;top:150px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFF3B0,#FFD76A 45%,#E8B34A 100%);border:5px double #B9474D;box-shadow:0 12px 0 #9A7030,0 22px 30px rgba(0,0,0,.3);transform:rotate(-12deg);display:flex;align-items:center;justify-content:center;text-align:center;color:#B9474D;font-weight:900;z-index:3}
 .stamp small{display:block;font-size:12px;letter-spacing:.08em}
 .stamp b{display:block;font-size:24px;line-height:1.05}
 .stamp em{display:block;font-style:normal;font-size:13px;background:#B9474D;color:#FFE9A6;border-radius:6px;padding:3px 8px;margin-top:4px}
@@ -117,7 +119,7 @@ h2 em{font-style:normal;color:var(--red)}
 .pt{background:linear-gradient(180deg,#FFE9A6,#F2B94A);color:#5A2E00;font-weight:900;font-size:11px;padding:5px 9px;border-radius:7px;box-shadow:0 3px 0 #C98A2B}
 .trust2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .cert-card{background:#fff;border:1px solid #E1EAFB;border-radius:16px;overflow:hidden;box-shadow:0 8px 0 #E3ECFB}
-.cert-card img{width:100%;display:block;max-height:260px;object-fit:cover;object-position:top}
+.cert-card img{width:100%;display:block;max-height:200px;object-fit:cover;object-position:top}
 .cc-t{padding:12px 14px}
 .cc-t p{margin:6px 0 0;font-size:14px}
 .cc-stack{display:flex;flex-direction:column;gap:14px}
@@ -138,6 +140,14 @@ h2 em{font-style:normal;color:var(--red)}
 .kl{font-size:12px;opacity:.9;margin-top:2px}
 .kd{display:flex;justify-content:space-between;margin-top:14px;padding-top:12px;border-top:1px dashed rgba(255,255,255,.35);font-size:13px}
 .kd b{font-size:17px;font-weight:900}
+.says{display:grid;grid-template-columns:1fr;gap:8px}
+.say{background:#2B3F63;color:#fff;border-radius:10px;padding:10px 14px;font-size:14px;font-weight:700;border-left:5px solid #FFD76A}
+.kvrow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:6px}
+.kv{background:#fff;border:1px solid #E1EAFB;border-radius:14px;padding:14px;box-shadow:0 6px 0 #E3ECFB;position:relative}
+.kvr{position:absolute;top:10px;right:12px;font-weight:900;color:#B9474D;font-size:13px}
+.kvp{font-weight:800;color:var(--navy);font-size:14px;padding-right:30px;line-height:1.3}
+.kvg{font-weight:900;font-size:24px;color:#B9474D;margin-top:8px}
+.kvm{font-size:12px;color:var(--mute);margin-top:4px}
 footer{padding:30px 44px 36px;display:flex;align-items:center;justify-content:space-between;color:var(--mute);font-size:13px}
 footer img{height:54px;width:54px;border-radius:12px}
 </style>
@@ -237,13 +247,21 @@ footer img{height:54px;width:54px;border-radius:12px}
     </div>
   </div>
 
-  <h2 style="margin-top:30px">Bạn nói gì trong video</h2>
-  <p class="kicker">Câu nói sẵn, đúng với thông tin trên nhãn và số liệu trên.</p>
+</section>
+
+<section class="tips">
+  <h2>Bí quyết <em>hốt bạc</em> mách bạn</h2>
   <div class="says">
-    <div class="say">"Sữa rửa mặt tràm trà là sản phẩm bán chạy nhất 30Shine, và đang dẫn đầu doanh thu Dr.FORSKIN."</div>
-    <div class="say">"Serum 7 trong 1 dành cho nam, hơn 100K nam giới tin dùng, 7 công dụng ghi ngay trên chai."</div>
-    <div class="say">"Hàng giả thì 30Shine hoàn 120%, mình dùng là dùng đồ thật."</div>
+    <div class="say">Tràm trà là sản phẩm bán chạy nhất 30Shine, đang dẫn đầu doanh thu Dr.FORSKIN.</div>
+    <div class="say">Serum 7 trong 1 dành cho nam, hơn 100K nam giới tin dùng, 7 công dụng ghi trên chai.</div>
+    <div class="say">Hàng giả thì 30Shine hoàn 120%, mình dùng là đồ thật.</div>
   </div>
+</section>
+
+<section>
+  <h2>Key <em>ra đơn tốt</em> của KOC</h2>
+  <p class="kicker">Top video đã ra doanh thu, tách theo từng nhãn. Số liệu từ file TikTok Shop tháng 10–11.</p>
+<div class="sub toc"><span class="tag">GLANZEN</span></div><div class="kvrow"><div class="kv"><div class="kvr">#1</div><div class="kvp">Xịt tạo phồng tóc hương nước hoa GLANZEN BOOSTER X2 cho na</div><div class="kvg">3,0 triệu đ</div><div class="kvm">11 đơn · đăng 2026-06-12</div></div><div class="kv"><div class="kvr">#2</div><div class="kvp">Xịt tạo phồng tóc hương nước hoa GLANZEN BOOSTER X2 cho na</div><div class="kvg">2,6 triệu đ</div><div class="kvm">7 đơn · đăng 2025-05-18</div></div><div class="kv"><div class="kvr">#3</div><div class="kvp">Glanzen Sáp Vuốt Tóc Nam 30Shine Chính Hãng 60g - Độ Giữ N</div><div class="kvg">1,6 triệu đ</div><div class="kvm">9 đơn · đăng 2026-05-23</div></div></div><div class="sub da"><span class="tag">DR.FORSKIN</span></div><div class="kvrow"><div class="kv"><div class="kvr">#1</div><div class="kvp">Sữa rửa mặt nam Dr,FORSKIN Tràm Trà 100g - Dưỡng ẩm trắng </div><div class="kvg">3,9 triệu đ</div><div class="kvm">17 đơn · đăng 2026-09-06</div></div><div class="kv"><div class="kvr">#2</div><div class="kvp">Tinh chất Dr,FORSKIN Serum 7IN1 For Men 120ml dưỡng da cho</div><div class="kvg">3,6 triệu đ</div><div class="kvm">6 đơn · đăng 2026-05-14</div></div><div class="kv"><div class="kvr">#3</div><div class="kvp">Tinh chất Dr,FORSKIN Serum 7IN1 For Men 120ml dưỡng da cho</div><div class="kvg">3,3 triệu đ</div><div class="kvm">4 đơn · đăng 2026-08-02</div></div></div>
 </section>
 
 <section>
